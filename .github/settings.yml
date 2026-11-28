@@ -1,0 +1,5 @@
+---
+# https://github.com/apps/settings
+repository:
+  description: Transcribe audio files locally with noScribe using Docker Compose.
+  topics: noscribe, transcription, docker

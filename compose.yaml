@@ -1,0 +1,13 @@
+---
+services:
+  noscribe:
+    image: ghcr.io/kaixxx/noscribe:edge
+    command:
+      - "${INPUT:?INPUT MISSING!}"
+      - "${OUTPUT:-transkript.html}"
+      - --language
+      - "${LANGUAGE:-de}"
+      - --model
+      - "${MODEL:-local-whisper:precise}"
+    volumes:
+      - ./data:/data:rw
