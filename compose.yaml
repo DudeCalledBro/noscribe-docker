@@ -9,5 +9,6 @@ services:
       - "${LANGUAGE:-de}"
       - --model
       - "${MODEL:-local-whisper:precise}"
+      - --timestamps
     volumes:
       - ./data:/data:rw
